@@ -1,10 +1,11 @@
+import { describe, it } from "node:test";
 import expect from "expect";
 
 import calculateDepreciation, {
   assertPurchaseAmount,
   assertPurchaseDate,
   assertDepreciationYears,
-} from ".";
+} from "./index.ts";
 
 describe("calculateDepreciation()", () => {
   it("should handle January", () => {
